@@ -1,5 +1,3 @@
+fastapi
+uvicorn
 pandas
-requests
-matplotlib
-jinja2
-weasyprint
