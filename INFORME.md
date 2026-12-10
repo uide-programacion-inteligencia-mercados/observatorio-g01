@@ -24,4 +24,4 @@ Los datos vienen de la API del Banco Mundial y el informe indica fuente y númer
 2. `config_informe.json` tiene los textos del equipo (titular, lectura de negocio y recomendación).
 3. `plantillas/informe.html.j2` es el molde con huecos que rellena Jinja2.
 4. WeasyPrint imprime el PDF. Si el PDF sale roto, el portero lo rechaza y queda el informe anterior.
-5. Reloj del robot: `0 12 * * *`
+5. Reloj del robot: `0 7 * * 1-5`
