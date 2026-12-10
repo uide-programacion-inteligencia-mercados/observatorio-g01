@@ -7,7 +7,7 @@ Buscar en remax, buscar en fmi, buscar en banco mundial
 Buscar manualmente los precios y cargarlos luego en la herramienta
 
 ## Nuestra hora y por qué
-Reloj: `0 12 * * 1-5` (todos los días a las 12:00 UTC (07:00 en Quito))
+Reloj: `0 12 * * 1-5` (Lunes a viernes a las 12:00 UTC (07:00 en Quito))
 
 7:00 (hora Quito), por si activaron precios fantasma en la madrugada, nos aseguramos de correrlo en la mañana de cada dia
 
