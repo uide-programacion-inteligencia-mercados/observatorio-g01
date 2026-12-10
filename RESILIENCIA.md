@@ -12,7 +12,7 @@ La insignia de arriba dice si la última corrida del robot terminó bien (verde)
 
 - Filas mínimas: 10 · Antigüedad máxima del último dato: 4 años
 - Reintentos: 2, con espera inicial de 6 s que se duplica en cada intento
-- Reloj: `0 12 * * 1-5`
+- Reloj: `0 7 * * 1-5`
 
 ## Qué es una falla para nosotros
 Si se registran filas en 0 es una falla debido a que no indica una advertencia, se podría tomar como productos inexistentes y afecta el proceso de análisis
