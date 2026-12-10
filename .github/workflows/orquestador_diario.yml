@@ -9,7 +9,7 @@ name: Orquestador diario G01 - JC
 
 on:
   schedule:
-    - cron: "0 12 * * *"      # reloj del equipo: minuto 0, hora 12 UTC
+    - cron: "0 7 * * 1-5"      # reloj del equipo: minuto 0, hora 12 UTC
   workflow_dispatch:         # botón Run workflow en la pestaña Actions
     inputs:
       simular_falla:
