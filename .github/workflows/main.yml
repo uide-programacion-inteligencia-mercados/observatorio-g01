@@ -2,7 +2,7 @@ name: Orquestador diario G01
 
 on:
   schedule:
-    - cron: "0 12 * * *"      # todos los días a las 12:00 UTC (07:00 en Quito)
+    - cron: "0 12 * * 1-5"      # todos los días a las 12:00 UTC (07:00 en Quito)
   workflow_dispatch:         # botón para lanzarlo a mano desde la pestaña Actions
 
 permissions:
