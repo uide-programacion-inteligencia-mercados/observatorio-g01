@@ -103,3 +103,4 @@ fecha_utc,corrida,estado,motivo,filas,segundos
 2026-12-17T17:30:33+00:00,50114484132,verde,todo bien,22,2.0
 2026-12-17T19:20:17+00:00,50136757829,verde,todo bien,22,2.5
 2026-12-17T21:27:07+00:00,50161561932,verde,todo bien,22,1.9
+2026-12-17T21:33:45+00:00,50162759400,rojo,la fuente falló: FP.CPI.TOTL.ZG: no contestó después de 4 intentos (SIMULACRO: el Banco Mundial no contesta (falla provocada a propósito)),0,14.0
