@@ -38,7 +38,7 @@ app = FastAPI(
 def filas_de(codigo: str):
     filas = datos[datos["codigo"] == codigo]
     if filas.empty:
-        raise HTTPException(status_code=404, detail="Ese indicador no existe")
+        raise HTTPException(status_code=404, detail="Ese indicador es falso")
     return filas
 
 
